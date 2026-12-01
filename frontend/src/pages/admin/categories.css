@@ -1,0 +1,215 @@
+.categoryManager {
+    display: flex;
+    flex-direction: column;
+    gap: 18px
+}
+
+.managerCards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px
+}
+
+.managerCard {
+    background: #fff;
+    border: 1px solid #eadfd8;
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.managerCard span,
+.managerCard strong {
+    display: block
+}
+
+.managerCard span {
+    font-size: 12px;
+    color: #766c67
+}
+
+.managerCard strong {
+    font-size: 27px;
+    margin-top: 5px
+}
+
+.categoryLists {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px
+}
+
+.listCard {
+    background: #fff;
+    border: 1px solid #eadfd8;
+    border-radius: 14px;
+    overflow: hidden
+}
+
+.listHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 18px;
+    border-bottom: 1px solid #eee5df
+}
+
+.listHead h3 {
+    margin: 0
+}
+
+.listHead button {
+    border: 0;
+    background: #fff0f3;
+    color: #ff3f6c;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-weight: 800;
+    cursor: pointer
+}
+
+.listRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    border-bottom: 1px solid #f1ebe7
+}
+
+.listRow:last-child {
+    border-bottom: 0
+}
+
+.listRow span {
+    font-weight: 750
+}
+
+.listRow small {
+    display: block;
+    color: #8a7d76;
+    font-size: 11px;
+    margin-top: 3px
+}
+
+.listRow button {
+    border: 0;
+    background: #f7f2ef;
+    margin-left: 5px;
+    width: 30px;
+    height: 30px;
+    border-radius: 7px;
+    cursor: pointer
+}
+
+.listRow button:first-child {
+    color: #2563eb
+}
+
+.listRow button:last-child {
+    color: #dc2626
+}
+
+@media(max-width:750px) {
+
+    .managerCards,
+    .categoryLists {
+        grid-template-columns: 1fr
+    }
+}
+
+.managerCard {
+    min-height: 92px
+}
+
+.managerCard button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px
+}
+
+.categoryAccent {
+    background: linear-gradient(135deg, #fff7f9, #fff) !important
+}
+
+.subcategoryAccent {
+    background: linear-gradient(135deg, #f7f8ff, #fff) !important
+}
+
+.categoryTable td {
+    height: 58px
+}
+
+.generalTag {
+    font-size: 11px;
+    font-weight: 800;
+    color: #8b7b73;
+    background: #f5f0ed;
+    border-radius: 999px;
+    padding: 5px 8px
+}
+
+.listHead>div small {
+    display: block;
+    color: #8b7d76;
+    font-size: 11px;
+    margin-top: 4px
+}
+
+.listHead button {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px
+}
+
+.categoryModal {
+    width: min(500px, 100%)
+}
+
+.categoryModalHead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between
+}
+
+.categoryModalHead>div>span {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 900;
+    color: #ff3f6c
+}
+
+.categoryModalHead button {
+    border: 0;
+    background: #f7f2ef;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer
+}
+
+.categoryModal select,
+.categoryModal input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    height: 44px;
+    margin-top: 7px;
+    padding: 0 12px;
+    border: 1px solid #ddd2cb;
+    border-radius: 9px;
+    background: #fff;
+    font: inherit
+}
+
+.optional {
+    font-size: 11px;
+    color: #8c7e76;
+    font-weight: 500
+}
+
+.categoryModal .adminModalActions {
+    margin-top: 24px
+}

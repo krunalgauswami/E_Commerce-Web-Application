@@ -1,0 +1,230 @@
+.siteFooter {
+    background: #4b382f;
+    color: #eadfd8;
+    margin-top: 0
+}
+
+.footerInner {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 52px 42px 38px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.1fr 1.5fr;
+    gap: 45px
+}
+
+.footerLogo {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-size: 29px;
+    font-weight: 900
+}
+
+.footerLogo span {
+    color: #ff3f6c
+}
+
+.footerBrand p,
+.footerApp p {
+    color: #c8b7ae;
+    line-height: 1.6;
+    font-size: 14px;
+    max-width: 310px;
+    margin: 14px 0
+}
+
+.socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px
+}
+
+.socials svg {
+    width: 36px;
+    height: 36px;
+    padding: 8px;
+    border-radius: 50%;
+    background: #513a31;
+    color: #fff;
+    cursor: pointer
+}
+
+.socials svg:hover {
+    background: #ff3f6c
+}
+
+.footerCol h3,
+.footerApp h3 {
+    font-size: 13px;
+    letter-spacing: .8px;
+    color: #fff;
+    margin: 0 0 18px
+}
+
+.footerCol {
+    display: flex;
+    flex-direction: column;
+    gap: 11px
+}
+
+.footerCol a,
+.footerCol span {
+    color: #c8b7ae;
+    text-decoration: none;
+    font-size: 14px
+}
+
+.footerCol a:hover {
+    color: #fff
+}
+
+.storeBadges {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px
+}
+
+.storeBadge {
+    display: block;
+    appearance: none;
+    -webkit-appearance: none;
+    padding: 0;
+    margin: 0;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    border-radius: 8px;
+    line-height: 0;
+    transition: transform .18s ease, filter .18s ease
+}
+
+.storeBadge img {
+    width: 135px;
+    height: 44px;
+    object-fit: contain;
+    background: transparent;
+    border-radius: 7px;
+    display: block;
+    border: 0;
+    outline: 0
+}
+
+.storeBadge:hover {
+    transform: translateY(-2px)
+}
+
+.storeBadge.active {
+    outline: 2px solid #ff3f6c !important;
+    outline-offset: 2px;
+    transform: translateY(-2px)
+}
+
+.guarantee {
+    border-top: 0;
+    padding-top: 0;
+    margin-top: 20px !important;
+    font-size: 13px !important
+}
+
+.guarantee b {
+    color: #fff
+}
+
+.footerBottom {
+    border-top: 0;
+    max-width: 1500px;
+    margin: auto;
+    padding: 18px 42px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #b9a59b;
+    font-size: 12px
+}
+
+@media(max-width:900px) {
+    .footerInner {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .footerBottom {
+        padding: 18px 22px;
+        flex-direction: column
+    }
+}
+
+@media(max-width:560px) {
+    .footerInner {
+        grid-template-columns: 1fr;
+        padding: 38px 22px
+    }
+
+    .footerBottom {
+        padding: 18px 22px
+    }
+}
+
+.storeBadges {
+    align-items: center
+}
+
+.storeBadge,
+.storeBadge:visited,
+.storeBadge:focus {
+    border: 0 !important;
+    outline: 0 !important;
+    text-decoration: none
+}
+
+.storeBadge img {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important
+}
+
+.storeBadge.active {
+    outline: 2px solid #ff3f6c !important;
+    outline-offset: 3px
+}
+
+.storeBadge:focus-visible {
+    outline: 2px solid #ff3f6c !important;
+    outline-offset: 3px
+}
+
+/* App-store badges: no decorative top/bottom lines or browser link outlines. */
+.storeBadges {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    overflow: hidden
+}
+
+.storeBadge {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    overflow: hidden;
+    cursor: pointer
+}
+
+.storeBadge img {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    vertical-align: middle;
+    object-fit: fill
+}
+
+.storeBadge:focus,
+.storeBadge:active {
+    border: 0 !important;
+    box-shadow: none !important
+}
+
+.storeBadge.active {
+    outline: 2px solid #ff3f6c !important;
+    outline-offset: 2px
+}

@@ -1,0 +1,11 @@
+import { useLocation } from "react-router-dom";
+import Header from "./Header";
+import Home from "./Home";
+import ProductListing from "./ProductListing";
+import ProductDetails from "./ProductDetails";
+import Footer from "./Footer";
+const Main = () => { const location = useLocation(); 
+const details = location.pathname.startsWith('/product/'); 
+const products = location.pathname.startsWith('/products'); 
+return <><Header />{details ? <ProductDetails /> : products ? <ProductListing /> : <Home />}<Footer /></>;};
+export default Main;

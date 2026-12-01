@@ -1,0 +1,490 @@
+.adminProductsPage {
+  min-height: 100vh;
+  background: #f8f4f1;
+  padding: 30px 34px 55px;
+  color: #172238;
+}
+
+.adminProductsTop a {
+  color: #ff3f6c;
+  text-decoration: none;
+  font-weight: 800
+}
+
+.adminProductsTop h1 {
+  font-size: 40px;
+  margin: 8px 0 4px
+}
+
+.adminProductsTop p {
+  margin: 0;
+  color: #6d625d
+}
+
+.stockSummary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.stockSummary div {
+  background: #fff;
+  border: 1px solid #eadfd8;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 5px 18px rgba(60, 35, 25, .04);
+}
+
+.stockSummary span {
+  display: block;
+  color: #766c67;
+  font-size: 13px
+}
+
+.stockSummary strong {
+  display: block;
+  font-size: 28px;
+  margin-top: 8px
+}
+
+.productsPanel {
+  background: #fff;
+  border: 1px solid #eadfd8;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(60, 35, 25, .05);
+}
+
+.productsToolbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 24px;
+  border-bottom: 1px solid #eee5df;
+}
+
+.productsToolbar h2 {
+  margin: 0;
+  margin-right: auto;
+  font-size: 24px
+}
+
+.productSearch {
+  width: 310px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f7f5f4;
+  border: 1px solid #e6dfdb;
+  border-radius: 9px;
+  padding: 0 12px;
+}
+
+.productSearch span {
+  font-size: 24px;
+  color: #766c67
+}
+
+.productSearch input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+}
+
+.productsToolbar button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 17px;
+  background: #ff3f6c;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.productsTableWrap {
+  width: 100%;
+  overflow-x: auto
+}
+
+.productsTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1050px
+}
+
+.productsTable th {
+  background: #fff6f7;
+  color: #5f514c;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  text-align: left;
+  padding: 15px 18px;
+  border-bottom: 1px solid #eee5df;
+}
+
+.productsTable td {
+  padding: 15px 18px;
+  border-bottom: 1px solid #f0eae6;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.productsTable tbody tr:hover {
+  background: #fffafa
+}
+
+.adminProductName {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 210px
+}
+
+.adminProductName img {
+  width: 52px;
+  height: 62px;
+  object-fit: cover;
+  border-radius: 7px;
+  background: #f5f2f0;
+}
+
+.stockNumber {
+  font-size: 18px
+}
+
+.stockStatus {
+  display: inline-block;
+  padding: 7px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.stockStatus.in {
+  background: #e9f8ee;
+  color: #15803d
+}
+
+.stockStatus.low {
+  background: #fff4d9;
+  color: #a16207
+}
+
+.stockStatus.out {
+  background: #ffe8ea;
+  color: #dc2626
+}
+
+.productsMessage {
+  padding: 35px;
+  text-align: center;
+  color: #6d625d
+}
+
+.productsMessage.error {
+  color: #dc2626;
+  font-weight: 700
+}
+
+.productsMessage small {
+  display: block;
+  margin-top: 8px;
+  color: #766c67;
+  font-weight: 400
+}
+
+@media(max-width:900px) {
+  .stockSummary {
+    grid-template-columns: 1fr 1fr
+  }
+
+  .productsToolbar {
+    flex-wrap: wrap
+  }
+
+  .productsToolbar h2 {
+    width: 100%
+  }
+
+  .productSearch {
+    width: 100%
+  }
+}
+
+@media(max-width:600px) {
+  .adminProductsPage {
+    padding: 22px 15px
+  }
+
+  .adminProductsTop h1 {
+    font-size: 30px
+  }
+
+  .stockSummary {
+    grid-template-columns: 1fr
+  }
+}
+
+.addProductBtn {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 15px;
+  background: #ff3f6c;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer
+}
+
+.productAddForm {
+  width: min(760px, 100%);
+  max-height: 90vh;
+  overflow: auto
+}
+
+.productFormGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px
+}
+
+.productFormGrid label {
+  margin: 0
+}
+
+.productFormGrid input,
+.productFormGrid select,
+.productFormGrid textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  border: 1px solid #ddd2cb;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+  font: inherit
+}
+
+.productFormGrid textarea {
+  min-height: 90px;
+  resize: vertical
+}
+
+.productFormGrid .wide {
+  grid-column: 1/-1
+}
+
+@media(max-width:650px) {
+  .productFormGrid {
+    grid-template-columns: 1fr
+  }
+
+  .productFormGrid .wide {
+    grid-column: auto
+  }
+}
+
+/* .removeProductBtn {
+  border: none;
+  background: #fff0f3;
+  color: #ff3f6c;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.removeProductBtn:hover {
+  background: #ff3f6c;
+  color: white;
+} */
+
+.productActions {
+  display: flex;
+  gap: 7px
+}
+
+.productActions button {
+  border: 0;
+  border-radius: 7px;
+  padding: 9px 10px;
+  font-weight: 800;
+  cursor: pointer
+}
+
+.editProductBtn {
+  background: #eef5ff;
+  color: #2563eb
+}
+
+.removeProductBtn {
+  background: #fff0f3;
+  color: #ff3f6c
+}
+
+.removeProductBtn:hover {
+  background: #ff3f6c;
+  color: #fff
+}
+
+.iconAction {
+  display: grid;
+  place-items: center;
+  font-size: 16px
+}
+
+.adminModal {
+  position: fixed;
+  inset: 0;
+  background: rgba(28, 18, 14, .45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000
+}
+
+.adminModalCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .2);
+  max-width: 560px;
+  width: 100%
+}
+
+.adminModalCard h2 {
+  margin-top: 0
+}
+
+.adminModalCard label {
+  display: block;
+  font-weight: 700;
+  color: #5a4a42;
+  margin-bottom: 10px
+}
+
+.adminModalCard input,
+.adminModalCard select,
+.adminModalCard textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #ddd2cb;
+  border-radius: 8px;
+  font: inherit
+}
+
+.adminModalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px
+}
+
+.adminButton {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 17px;
+  background: #ff3f6c;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer
+}
+
+.adminButton.light {
+  background: #f2ece8;
+  color: #5a4a42
+}
+
+.productsTableWrap {
+  max-height: 620px;
+  overflow: auto
+}
+
+.productsTable thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2
+}
+
+.imageField small {
+  display: block;
+  margin-top: 5px;
+  color: #8c7e76;
+  font-size: 11px;
+  font-weight: 400
+}
+
+.productImagePreview {
+  display: block;
+  margin-top: 9px;
+  width: 76px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #eadfd8
+}
+
+.imageField input[type=file] {
+  padding: 9px
+}
+
+.productsPanel {
+  border-radius: 18px
+}
+
+.productsTableWrap {
+  max-height: 620px;
+  overflow: auto
+}
+
+.productsTable {
+  min-width: 980px
+}
+
+.productsTable th {
+  padding: 12px 13px
+}
+
+.productsTable td {
+  padding: 12px 13px
+}
+
+.adminProductName {
+  min-width: 180px
+}
+
+.adminProductName img {
+  width: 48px;
+  height: 58px;
+  border-radius: 8px;
+  object-fit: cover
+}
+
+.productActions {
+  white-space: nowrap
+}
+
+.iconAction {
+  width: 38px;
+  height: 38px;
+  padding: 0 !important
+}
+
+.productFormGrid {
+  gap: 14px 16px
+}
+
+.productImagePreview {
+  width: 82px;
+  height: 100px;
+  object-fit: cover
+}

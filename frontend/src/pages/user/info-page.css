@@ -1,0 +1,81 @@
+.infoPage {
+    min-height: 62vh;
+    background: #fbf7f4;
+    padding: 55px 20px 80px
+}
+
+.infoCard {
+    max-width: 900px;
+    margin: auto;
+    background: #fffdfb;
+    border: 1px solid #eadfd8;
+    border-radius: 18px;
+    padding: 42px;
+    box-shadow: 0 12px 35px rgba(74, 47, 35, .06)
+}
+
+.infoBack {
+    color: #ff3f6c;
+    font-weight: 800
+}
+
+.infoEyebrow {
+    display: block;
+    color: #9a7b6b;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.4px;
+    margin-top: 32px
+}
+
+.infoCard h1 {
+    font-size: 32px;
+    color: #3b2a24;
+    margin: 8px 0 12px
+}
+
+.infoCard>p {
+    color: #74665e;
+    line-height: 1.7;
+    max-width: 760px
+}
+
+.infoItems {
+    margin-top: 25px;
+    display: grid;
+    gap: 12px
+}
+
+.infoItems div {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 15px;
+    border: 1px solid #f0e6e0;
+    border-radius: 10px;
+    background: #fff8f5;
+    color: #554941;
+    line-height: 1.55
+}
+
+.infoItems b {
+    width: 25px;
+    height: 25px;
+    flex: 0 0 25px;
+    border-radius: 50%;
+    background: #ffe5ec;
+    color: #ff3f6c;
+    display: grid;
+    place-items: center;
+    font-size: 12px
+}
+
+@media(max-width:600px) {
+    .infoCard {
+        padding: 28px 20px
+    }
+
+    .infoCard h1 {
+        font-size: 26px
+    }
+}

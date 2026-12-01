@@ -1,0 +1,58 @@
+.adminSection {
+    min-height: 100vh;
+    background: #f8f4f1;
+    padding: 45px;
+    flex: 1
+}
+
+.adminSection a {
+    color: #ff3f6c;
+    text-decoration: none;
+    font-weight: 800
+}
+
+.adminSection h1 {
+    font-size: 32px
+}
+
+.adminSectionCard {
+    background: #fff;
+    border: 1px solid #eadfd8;
+    border-radius: 14px;
+    padding: 28px;
+    max-width: 900px
+}
+
+.adminSectionGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 22px
+}
+
+.adminSectionGrid span {
+    padding: 20px;
+    background: #fff0f3;
+    color: #ff3f6c;
+    font-weight: 900;
+    border-radius: 8px
+}
+
+.adminSection button {
+    border: 0;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-weight: 900
+}
+
+@media(max-width:700px) {
+    .adminSection {
+        padding: 25px
+    }
+
+    .adminSectionGrid {
+        grid-template-columns: 1fr 1fr
+    }
+}

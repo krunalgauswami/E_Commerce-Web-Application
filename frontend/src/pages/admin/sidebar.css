@@ -1,0 +1,28 @@
+.sidebarContainer {
+    display: flex;
+    height: 77.7vh;
+    width: 11vw;
+    background-color: #343028;
+    padding-top: 32px;
+    font-size: 30px;
+    gap: 15px;
+    flex-Direction: column;
+    min-Height: 75vh;
+}
+
+.sidebarContainer a {
+    display: flex;
+    color: #d7d1c0;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-size: 22px;
+    gap: 3px;
+}
+
+.sidebarContainer a:hover {
+    background: #454841;
+}
+
+.sidebarContainer a.active {
+    background: #50514d;
+}

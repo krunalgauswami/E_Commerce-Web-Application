@@ -1,0 +1,86 @@
+.aboutPage {
+    min-height: 65vh;
+    background: #fbf7f4;
+    padding: 55px 20px 80px
+}
+
+.aboutCard {
+    max-width: 980px;
+    margin: auto;
+    background: #fff;
+    border: 1px solid #eadfd8;
+    border-radius: 20px;
+    padding: 48px;
+    box-shadow: 0 14px 40px rgba(74, 47, 35, .07)
+}
+
+.aboutEyebrow {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #ff3f6c
+}
+
+.aboutCard h1 {
+    font-size: 42px;
+    margin: 10px 0;
+    color: #2e2521
+}
+
+.aboutCard h1 span {
+    color: #ff3f6c
+}
+
+.aboutLead {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #74665e;
+    max-width: 780px
+}
+
+.aboutGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 30px
+}
+
+.aboutGrid>div {
+    padding: 22px;
+    border: 1px solid #eee2db;
+    border-radius: 14px;
+    background: #fffaf7
+}
+
+.aboutGrid h2 {
+    font-size: 19px;
+    margin: 0 0 9px;
+    color: #3d302a
+}
+
+.aboutGrid p {
+    margin: 0;
+    line-height: 1.65;
+    color: #756860
+}
+
+.aboutTagline {
+    margin-top: 30px;
+    font-weight: 900;
+    color: #ff3f6c;
+    font-size: 18px
+}
+
+@media(max-width:700px) {
+    .aboutCard {
+        padding: 30px 22px
+    }
+
+    .aboutCard h1 {
+        font-size: 32px
+    }
+
+    .aboutGrid {
+        grid-template-columns: 1fr
+    }
+}

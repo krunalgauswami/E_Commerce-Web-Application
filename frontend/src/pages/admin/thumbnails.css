@@ -1,0 +1,236 @@
+.thumbManager {
+    display: grid;
+    gap: 22px
+}
+
+.thumbToolbar {
+    background: #fff;
+    border: 1px solid #e8e1dd;
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+    align-items: center;
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .055)
+}
+
+.thumbToolbar h2 {
+    margin: 0 0 6px
+}
+
+.thumbToolbar p {
+    margin: 0;
+    color: #7c7470;
+    font-size: 13px
+}
+
+.thumbTools {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap
+}
+
+.thumbTools input,
+.thumbTools select {
+    height: 42px;
+    border: 1px solid #ded8d4;
+    border-radius: 10px;
+    padding: 0 12px;
+    background: #fff;
+    font: inherit
+}
+
+.uploadThumbBtn,
+.miniUpload {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 0;
+    background: #ff3f6c;
+    color: #fff;
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-weight: 800;
+    cursor: pointer
+}
+
+.uploadThumbBtn.disabled {
+    opacity: .6;
+    pointer-events: none
+}
+
+.thumbGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px
+}
+
+.thumbProductCard {
+    background: #fff;
+    border: 1px solid #e8e1dd;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .05)
+}
+
+.thumbProductHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px
+}
+
+.thumbMain {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0
+}
+
+.thumbMain>img {
+    width: 58px;
+    height: 68px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #f7f4f1
+}
+
+.thumbMain strong,
+.thumbMain small {
+    display: block
+}
+
+.thumbMain strong {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 310px
+}
+
+.thumbMain small {
+    margin-top: 4px;
+    color: #8a817c;
+    font-size: 12px
+}
+
+.miniUpload {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    flex: 0 0 40px
+}
+
+.thumbPhotos {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #f0ebe7
+}
+
+.thumbPhoto {
+    width: 104px;
+    height: 132px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    background: #f6f3f1;
+    border: 1px solid #e8e1dd
+}
+
+.thumbPhoto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block
+}
+
+.thumbPhotoActions {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    display: flex;
+    gap: 5px
+}
+
+.thumbPhotoActions button,
+.thumbEditBtn {
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .92);
+    color: #c83b59;
+    display: grid;
+    place-items: center;
+    cursor: pointer
+}
+
+.thumbPhoto button {
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .92);
+    color: #c83b59;
+    display: grid;
+    place-items: center;
+    cursor: pointer
+}
+
+.thumbPhoto span {
+    position: absolute;
+    left: 7px;
+    bottom: 7px;
+    background: rgba(36, 28, 25, .78);
+    color: #fff;
+    border-radius: 6px;
+    padding: 3px 6px;
+    font-size: 10px;
+    font-weight: 800
+}
+
+.noThumb {
+    height: 132px;
+    min-width: 150px;
+    border: 1px dashed #d9d0cb;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: #9b9089;
+    font-size: 12px
+}
+
+.noThumb svg {
+    font-size: 25px
+}
+
+@media(max-width:900px) {
+    .thumbToolbar {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .thumbGrid {
+        grid-template-columns: 1fr
+    }
+}
+
+@media(max-width:560px) {
+    .thumbTools {
+        width: 100%
+    }
+
+    .thumbTools input,
+    .thumbTools select {
+        width: 100%;
+        box-sizing: border-box
+    }
+
+    .uploadThumbBtn {
+        width: 100%
+    }
+}

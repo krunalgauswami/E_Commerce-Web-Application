@@ -1,0 +1,377 @@
+.storeBannerPage {
+    display: flex;
+    flex-direction: column;
+    gap: 22px
+}
+
+.storeBannerHero {
+    background: #fff;
+    border: 1px solid #e8e1dc;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 10px 30px rgba(31, 41, 55, .06);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 18px
+}
+
+.storeBannerPreview {
+    position: relative;
+    min-height: 270px;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #f6eee8
+}
+
+.storeBannerPreview img {
+    width: 100%;
+    height: 100%;
+    min-height: 270px;
+    object-fit: cover;
+    display: block
+}
+
+.storeBannerOverlay {
+    position: absolute;
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 58%;
+    padding: 20px 22px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .72);
+    backdrop-filter: blur(5px)
+}
+
+.storeBannerOverlay small {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 900;
+    color: #765e54
+}
+
+.storeBannerOverlay h2 {
+    font-size: 38px;
+    line-height: 1.05;
+    margin: 8px 0;
+    color: #172238
+}
+
+.storeBannerOverlay h2::first-letter {}
+
+.storeBannerOverlay p {
+    margin: 0 0 15px;
+    color: #5f514c
+}
+
+.storeBannerOverlay button {
+    border: 0;
+    border-radius: 999px;
+    background: #ff3f6c;
+    color: #fff;
+    font-weight: 900;
+    padding: 10px 20px
+}
+
+.bannerBenefits {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    padding: 8px
+}
+
+.bannerBenefits div {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    column-gap: 10px;
+    align-items: center
+}
+
+.bannerBenefits b {
+    grid-row: 1/3;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #fff0f3;
+    color: #ff3f6c
+}
+
+.bannerBenefits strong {
+    font-size: 14px
+}
+
+.bannerBenefits span {
+    font-size: 11px;
+    color: #8b7d75;
+    margin-top: 2px
+}
+
+.bannerListCard {
+    background: #fff;
+    border: 1px solid #e8e1dc;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 10px 30px rgba(31, 41, 55, .06)
+}
+
+.bannerListHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 6px 16px
+}
+
+.bannerListHead h2 {
+    margin: 0 0 4px;
+    font-size: 23px
+}
+
+.bannerListHead span {
+    color: #81746d;
+    font-size: 13px
+}
+
+.bannerListHead button {
+    display: flex;
+    align-items: center;
+    gap: 7px
+}
+
+.bannerTableWrap {
+    overflow: auto
+}
+
+.bannerTable {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 820px
+}
+
+.bannerTable th {
+    background: #f8fafc;
+    color: #5f6875;
+    text-align: left;
+    font-size: 11px;
+    text-transform: uppercase;
+    padding: 13px 14px;
+    border-bottom: 1px solid #e7e9ee
+}
+
+.bannerTable td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #eef0f3;
+    font-size: 13px;
+    vertical-align: middle
+}
+
+.bannerTable tr:hover td {
+    background: #fffafb
+}
+
+.bannerThumb {
+    width: 175px;
+    height: 58px;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #f4efeb;
+    border: 1px solid #e8e1dc;
+    display: grid;
+    place-items: center
+}
+
+.bannerThumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.bannerThumb span {
+    color: #a08f84;
+    font-size: 22px
+}
+
+.bannerTable td:nth-child(3) strong,
+.bannerTable td:nth-child(3) small {
+    display: block
+}
+
+.bannerTable td:nth-child(3) small {
+    margin-top: 4px;
+    color: #8b7d75
+}
+
+.activePill {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: #e6f8ed;
+    color: #15803d;
+    font-weight: 800;
+    font-size: 11px
+}
+
+.bannerRowActions {
+    display: flex;
+    gap: 8px
+}
+
+.bannerRowActions button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-weight: 800;
+    cursor: pointer
+}
+
+.editBannerBtn {
+    background: #ff3f6c;
+    color: #fff
+}
+
+.deleteBannerBtn {
+    background: #f2f5f8;
+    color: #5d6977
+}
+
+.bannerModal {
+    width: min(720px, 100%);
+    max-height: 90vh;
+    overflow: auto
+}
+
+.bannerModalHead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 15px
+}
+
+.bannerModalHead span {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #ff3f6c;
+    font-weight: 900
+}
+
+.bannerModalHead h2 {
+    margin: 4px 0 0
+}
+
+.bannerModalHead>button {
+    border: 0;
+    background: #f4f5f7;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 17px
+}
+
+.bannerModalPreview {
+    height: 210px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #f5f1ee;
+    margin-bottom: 16px;
+    display: grid;
+    place-items: center
+}
+
+.bannerModalPreview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.bannerModalPreview div {
+    display: grid;
+    place-items: center;
+    gap: 8px;
+    color: #9a8b82
+}
+
+.bannerModalPreview svg {
+    font-size: 34px
+}
+
+.bannerModal label {
+    display: block;
+    font-size: 13px;
+    font-weight: 800;
+    color: #5a4a42;
+    margin: 12px 0
+}
+
+.bannerModal input,
+.bannerModal textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 6px;
+    border: 1px solid #ddd2cb;
+    border-radius: 9px;
+    padding: 11px;
+    font: inherit
+}
+
+.bannerModal textarea {
+    min-height: 85px;
+    resize: vertical
+}
+
+.bannerModal input[type=file] {
+    padding: 9px
+}
+
+.bannerModal small {
+    display: block;
+    margin-top: 5px;
+    color: #8c7e76;
+    font-weight: 400
+}
+
+.bannerModalGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px
+}
+
+@media(max-width:850px) {
+    .storeBannerHero {
+        grid-template-columns: 1fr
+    }
+
+    .bannerBenefits {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .storeBannerOverlay {
+        max-width: 70%
+    }
+}
+
+@media(max-width:620px) {
+    .bannerBenefits {
+        grid-template-columns: 1fr
+    }
+
+    .storeBannerOverlay {
+        left: 4%;
+        max-width: 88%
+    }
+
+    .storeBannerOverlay h2 {
+        font-size: 27px
+    }
+
+    .bannerModalGrid {
+        grid-template-columns: 1fr
+    }
+}

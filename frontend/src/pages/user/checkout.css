@@ -1,0 +1,235 @@
+.checkoutPage {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 45px 20px 80px;
+    min-height: 60vh
+}
+
+.checkoutPage h1 {
+    text-align: center
+}
+
+.checkoutCard {
+    background: #fff;
+    border: 1px solid #eee2dc;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(74, 47, 35, .06)
+}
+
+.checkoutCard h2 {
+    font-size: 17px;
+    margin: 8px 0 12px
+}
+
+.checkoutCard textarea {
+    width: 100%;
+    min-height: 120px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 14px;
+    resize: vertical;
+    font: inherit
+}
+
+.checkoutCard label {
+    display: block;
+    padding: 10px 0
+}
+
+.checkoutCard button {
+    width: 100%;
+    border: 0;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: 900;
+    margin-top: 20px
+}
+
+.checkoutError {
+    color: #d22;
+    text-align: center;
+    font-weight: 700
+}
+
+.checkoutSummary {
+    margin: 18px 0;
+    padding: 16px;
+    background: #fff8f6;
+    border: 1px solid #eadfd8;
+    border-radius: 12px
+}
+
+.checkoutSummary div {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0;
+    color: #5a4940
+}
+
+.checkoutSummary strong {
+    font-size: 20px;
+    color: #241c19
+}
+
+.checkoutSummary b {
+    color: #ff3f6c
+}
+
+.qrOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 15, 12, .55);
+    display: grid;
+    place-items: center;
+    z-index: 2000;
+    padding: 20px
+}
+
+.qrCard {
+    position: relative;
+    width: min(360px, 100%);
+    background: #fff;
+    border-radius: 18px;
+    padding: 28px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25)
+}
+
+.qrCard img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    margin: 12px auto 18px;
+    display: block
+}
+
+.qrCard h2 {
+    margin: 0 0 6px
+}
+
+.qrCard p {
+    color: #756963;
+    font-size: 13px
+}
+
+.qrClose {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    border: 0;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer
+}
+
+.qrPaidBtn {
+    width: 100%;
+    border: 0;
+    border-radius: 9px;
+    padding: 12px;
+    background: #ff3f6c;
+    color: #fff;
+    font-weight: 800;
+    cursor: pointer
+}
+
+.savedAddressChoice {
+    width: 100%;
+    text-align: left;
+    border: 1px solid #eadfd8;
+    background: #fffaf7;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 0 0 10px;
+    cursor: pointer
+}
+
+.savedAddressChoice.selected {
+    border-color: #ff3f6c;
+    background: #fff1f4
+}
+
+.savedAddressChoice strong,
+.savedAddressChoice span {
+    display: block
+}
+
+.savedAddressChoice strong {
+    color: #ff3f6c;
+    font-size: 13px
+}
+
+.savedAddressChoice span {
+    color: #5f514c;
+    font-size: 12px;
+    margin-top: 4px;
+    line-height: 1.4
+}
+
+.buyNowSummary {
+    margin: 12px 0;
+    padding: 11px 13px;
+    border: 1px solid #eadfd8;
+    border-radius: 9px;
+    background: #fffaf7;
+    color: #5f514c;
+    font-size: 13px
+}
+
+.qrTimer {
+    font-size: 16px;
+    font-weight: 900;
+    color: #ff3f6c;
+    margin-top: 8px
+}
+
+.qrProcessingHint {
+    font-size: 12px;
+    color: #8a817c;
+    margin-bottom: 12px
+}
+
+.processingSpinner {
+    width: 42px;
+    height: 42px;
+    border: 4px solid #f2dce2;
+    border-top-color: #ff3f6c;
+    border-radius: 50%;
+    margin: 8px auto 18px;
+    animation: easyshopSpin 1s linear infinite
+}
+
+@keyframes easyshopSpin {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+.buyNowSummary {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: 7px;
+    align-items: center;
+    background: #fff6f8;
+    border-color: #ffd0da
+}
+
+.buyNowSummary strong {
+    color: #111827;
+    font-size: 17px
+}
+
+.qrCard {
+    border: 1px solid #eadfd8
+}
+
+.qrTimer {
+    font-variant-numeric: tabular-nums
+}
+
+.qrProcessingHint {
+    font-weight: 700
+}

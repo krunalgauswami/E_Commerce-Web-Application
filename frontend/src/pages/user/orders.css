@@ -1,0 +1,253 @@
+.ordersPage {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 38px 28px 70px;
+    background: #fbfaf9;
+    min-height: 70vh
+}
+
+.ordersHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 24px
+}
+
+.ordersHead span {
+    font-size: 12px;
+    color: #ff3f6c;
+    font-weight: 900
+}
+
+.ordersHead h1 {
+    margin: 5px 0 0;
+    font-size: 32px
+}
+
+.ordersHead button,
+.successActions button {
+    border: 0;
+    background: #ff3f6c;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-weight: 900;
+    cursor: pointer
+}
+
+.orderCard {
+    background: #fff;
+    border: 1px solid #eadfd8;
+    border-radius: 12px;
+    margin: 18px 0;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(50, 30, 20, .05)
+}
+
+.orderTop {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 20px;
+    border-bottom: 1px solid #eee5df
+}
+
+.orderTop small {
+    display: block;
+    color: #8a817c;
+    margin-top: 5px
+}
+
+.orderTop strong {
+    font-size: 18px
+}
+
+.orderStatus {
+    padding: 20px
+}
+
+.orderStatus>b span {
+    color: #ff3f6c
+}
+
+.statusTrack {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin: 24px 10px 8px
+}
+
+.statusTrack:before {
+    content: "";
+    position: absolute;
+    left: 5%;
+    right: 5%;
+    top: 14px;
+    height: 2px;
+    background: #e7ded9
+}
+
+.statusStep {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    color: #999;
+    font-size: 12px;
+    font-weight: 800
+}
+
+.statusStep i {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #eee8e4;
+    font-style: normal
+}
+
+.statusStep.done {
+    color: #ff3f6c
+}
+
+.statusStep.done i {
+    background: #ff3f6c;
+    color: #fff
+}
+
+.cancelled {
+    color: #dc2626;
+    font-weight: 800;
+    margin-top: 10px
+}
+
+.orderItems {
+    border-top: 1px solid #eee5df
+}
+
+.orderItem {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f2ece8
+}
+
+.orderItem img {
+    width: 70px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 7px;
+    background: #f5f1ee
+}
+
+.orderItemInfo {
+    min-width: 0;
+    flex: 1
+}
+
+.orderItem p {
+    margin: 7px 0;
+    color: #766c67;
+    font-size: 13px
+}
+
+.orderItemTotal {
+    margin-left: auto;
+    background: #fff1f4;
+    color: #ff3f6c;
+    border: 1px solid #ffd2dc;
+    border-radius: 9px;
+    padding: 9px 12px;
+    font-size: 15px;
+    white-space: nowrap
+}
+
+.orderMeta {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 18px 20px;
+    background: #fffaf7;
+    font-size: 13px;
+    color: #766c67
+}
+
+.ordersError {
+    color: #dc2626;
+    font-weight: 800
+}
+
+.emptyOrders {
+    text-align: center;
+    padding: 70px;
+    background: #fff;
+    border: 1px solid #eadfd8;
+    border-radius: 12px
+}
+
+@media(max-width:650px) {
+    .orderItemTotal {
+        font-size: 13px;
+        padding: 8px 9px
+    }
+
+    .orderItem {
+        padding: 13px 14px
+    }
+
+    .ordersHead {
+        align-items: start;
+        gap: 15px;
+        flex-direction: column
+    }
+
+    .orderMeta {
+        grid-template-columns: 1fr
+    }
+
+    .statusStep {
+        font-size: 10px
+    }
+}
+
+.orderItem {
+    position: relative
+}
+
+.orderItemTotal {
+    margin-left: auto;
+    min-width: 105px;
+    text-align: center;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: #fff1f4;
+    color: #ff3f6c;
+    font-size: 16px;
+    font-weight: 900
+}
+
+.orderTop>strong {
+    background: #fff1f4;
+    color: #ff3f6c;
+    border-radius: 10px;
+    padding: 9px 13px
+}
+
+.orderMeta {
+    border-top: 1px solid #f0e7e2;
+    padding-top: 14px;
+    margin-top: 0
+}
+
+@media(max-width:600px) {
+    .buyNowSummary {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .orderItemTotal {
+        min-width: auto
+    }
+}

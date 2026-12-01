@@ -1,0 +1,198 @@
+.adminDash {
+    min-height: 100vh;
+    display: flex;
+    background: #f7f7f8
+}
+
+.adminDash aside {
+    width: 240px;
+    background: #171717;
+    color: #fff;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.adminDash aside a,
+.adminDash aside button {
+    padding: 14px 16px;
+    color: #eee;
+    text-decoration: none;
+    background: transparent;
+    border: 0;
+    text-align: left;
+    border-radius: 7px;
+    font: inherit;
+    cursor: pointer
+}
+
+.adminDash aside a:hover,
+.adminDash aside button:hover {
+    background: #ff3f6c
+}
+
+.adminDashLogo {
+    font-size: 24px;
+    font-weight: 900;
+    padding: 8px 16px 24px
+}
+
+.adminDashLogo span {
+    color: #ff3f6c
+}
+
+.adminDash>section {
+    flex: 1;
+    padding: 45px
+}
+
+.adminWelcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.adminWelcome p {
+    color: #ff3f6c;
+    font-weight: 800
+}
+
+.adminWelcome h1 {
+    margin: 8px 0
+}
+
+.adminWelcome span {
+    color: #777
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 35px 0
+}
+
+.stats div,
+.adminActions a {
+    background: #fff;
+    border: 1px solid #eadfd8;
+    border-radius: 18px;
+    padding: 22px;
+    text-decoration: none;
+    color: #241c19;
+    box-shadow: 0 8px 24px rgba(31, 41, 55, .06)
+}
+
+.stats div:nth-child(1) {
+    background: #fff5f7
+}
+
+.stats div:nth-child(2) {
+    background: #f4f8ff
+}
+
+.stats div:nth-child(3) {
+    background: #f2fbf5
+}
+
+.stats div:nth-child(4) {
+    background: #fff9ed
+}
+
+.adminActions a:nth-child(1) {
+    background: #fff8fa
+}
+
+.adminActions a:nth-child(2) {
+    background: #f7f8ff
+}
+
+.adminActions a:nth-child(3) {
+    background: #f4fbf7
+}
+
+.adminActions a:nth-child(4) {
+    background: #fffaf2
+}
+
+.stats span {
+    display: block;
+    color: #777;
+    font-size: 13px
+}
+
+.stats strong {
+    display: block;
+    font-size: 25px;
+    margin-top: 10px
+}
+
+.adminActions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px
+}
+
+.adminActions a {
+    font-weight: 800
+}
+
+.adminActions a:hover {
+    border-color: #ff3f6c;
+    color: #ff3f6c;
+    transform: translateY(-2px)
+}
+
+.stats div,
+.adminActions a {
+    transition: transform .18s ease, box-shadow .18s ease
+}
+
+@media(max-width:900px) {
+    .adminDash aside {
+        width: 190px
+    }
+
+    .stats,
+    .adminActions {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .adminDash>section {
+        padding: 25px
+    }
+}
+
+@media(max-width:600px) {
+    .adminDash {
+        flex-direction: column
+    }
+
+    .adminDash aside {
+        width: auto
+    }
+
+    .stats,
+    .adminActions {
+        grid-template-columns: 1fr
+    }
+}
+
+/* Soft, light admin dashboard cards requested for the model dashboard. */
+.adminActions a {
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .055);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease
+}
+
+.stats div {
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(31, 41, 55, .055)
+}
+
+.stats div:hover,
+.adminActions a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 32px rgba(31, 41, 55, .09)
+}

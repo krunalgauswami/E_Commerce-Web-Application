@@ -1,0 +1,33 @@
+.mbox {
+    height: 42vh;
+    width: 15vw;
+    margin-left: 50px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    border: 2px solid rgb(201, 200, 200);
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    font-size: 22px;
+    border-radius: 10px;
+}
+
+.mimg {
+    height: 30vh;
+    width: 15vw;
+    border-radius: 10px;
+}
+
+.mboxs {
+    height: 42vh;
+    width: 15vw;
+    margin-left: 120px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    border: 2px solid rgb(201, 200, 200);
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    font-size: 22px;
+    border-radius: 10px;
+}
